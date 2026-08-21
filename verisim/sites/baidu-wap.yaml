@@ -1,0 +1,36 @@
+# 百度移动版 —— 第三方公开站点，仅作端到端功能冒烟：
+#   打开 + 搜"天气" + 逐条点进读到底 + 后退 + 再搜"新闻" + 再逐条读。
+# 无登录、无抓取、无规模化。选择器由真实浏览器扒取。
+base_url: https://wap.baidu.com/
+persona_constraints: { device: mobile }
+
+query:  天气          # 首次搜索词
+query2: 新闻          # 后退后二次搜索词
+visits_range: [2, 3]  # 每次搜索点进几条结果（随机区间）
+misclick_prob: 0.2    # 浏览时"手滑点错→加载后退回"的随机概率
+
+# 提交方式：auto=掷骰（多数先敲回车，回车没让 URL 变则回退点按钮）
+# 可选 enter / click 强制单一方式。（结果页二次搜索剧本会自动改用 enter）
+submit: auto
+
+# 完整旅程剧本（搜索→逐条读到底→返回→再搜→再逐条读）。
+scenario: search_read_return
+
+selectors:
+  search_box: "#index-kw"        # 首页搜索框
+  submit:     "#index-bn"        # 首页"百度一下"按钮
+  # 结果链接：候选列表，逐个尝试（百度结果页结构常变、每次还可能不同，多留几手）
+  result_link:
+    - ".c-result-content a"
+    - "#results a"
+    - ".result a"
+  # 结果页搜索框：候选列表；全未命中则剧本自动回首页用 search_box 重搜
+  results_search_box:
+    - "input[name=word]"
+    - "#kw"
+    - ".se-search-input"
+  # 下一页：尽力而为，命中则翻页，未命中则跳过（不影响主流程）
+  next_page:
+    - "a.new-nextpage"
+    - "a.new-nextpage-only"
+    - "#page-controller a:last-child"

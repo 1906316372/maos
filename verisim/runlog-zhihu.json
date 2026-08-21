@@ -1,0 +1,647 @@
+{
+  "meta": {
+    "stack": "env-behavior",
+    "persona": "desktop-win-chrome",
+    "site": "zhihu",
+    "adapters": {
+      "persona": "static",
+      "network": "direct",
+      "engine": "nodriver",
+      "behavior": "human"
+    }
+  },
+  "duration_s": 101.0278,
+  "event_count": 105,
+  "events": [
+    {
+      "t": 0.0157,
+      "layer": "engine",
+      "action": "persona",
+      "detail": "desktop-win-chrome (windows/chrome)"
+    },
+    {
+      "t": 0.0167,
+      "layer": "network",
+      "action": "ready",
+      "detail": "direct (无代理 / 本机 TLS)"
+    },
+    {
+      "t": 0.7581,
+      "layer": "engine",
+      "action": "cookies",
+      "detail": "已载入会话 cookie ← E:\\Auto-Boost_Account\\verisim\\profiles\\zhihu-chrome\\verisim_cookies.dat"
+    },
+    {
+      "t": 0.7825,
+      "layer": "engine",
+      "action": "launch",
+      "detail": "nodriver (有头可见, 光标可视, network=direct (无代理 / 本机 TLS), profile=E:\\Auto-Boost_Account\\verisim\\profiles\\zhihu-chrome)"
+    },
+    {
+      "t": 1.7457,
+      "layer": "engine",
+      "action": "goto",
+      "detail": "https://www.zhihu.com/"
+    },
+    {
+      "t": 7.4024,
+      "layer": "engine",
+      "action": "ready",
+      "detail": "页面稳定"
+    },
+    {
+      "t": 8.5021,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "首屏观察 1.10s"
+    },
+    {
+      "t": 8.5036,
+      "layer": "scenario",
+      "action": "login",
+      "detail": "✓ 登录态正常"
+    },
+    {
+      "t": 8.9798,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=600 分 3 段缓动"
+    },
+    {
+      "t": 9.939,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "读第 1 屏 0.96s"
+    },
+    {
+      "t": 10.4835,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=600 分 4 段缓动"
+    },
+    {
+      "t": 11.6895,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "读第 2 屏 1.20s"
+    },
+    {
+      "t": 12.0863,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=462 分 3 段缓动"
+    },
+    {
+      "t": 12.8258,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "浏览信息流 0.74s"
+    },
+    {
+      "t": 12.8272,
+      "layer": "engine",
+      "action": "locate",
+      "detail": "[data-vfeed] -> (363,198)"
+    },
+    {
+      "t": 13.6493,
+      "layer": "behavior",
+      "action": "hover",
+      "detail": "[data-vfeed] @(538,215) 拟人移动"
+    },
+    {
+      "t": 14.6352,
+      "layer": "engine",
+      "action": "goto",
+      "detail": "https://zhuanlan.zhihu.com/p/1997256734620792341"
+    },
+    {
+      "t": 14.6352,
+      "layer": "scenario",
+      "action": "open",
+      "detail": "打开 (.TopstoryItem .ContentItem-title a) → https://zhuanlan.zhihu.com/p/1997256734620792341"
+    },
+    {
+      "t": 21.4222,
+      "layer": "engine",
+      "action": "ready",
+      "detail": "页面稳定"
+    },
+    {
+      "t": 22.3776,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "文章首屏 0.95s"
+    },
+    {
+      "t": 22.9868,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=514 分 4 段缓动"
+    },
+    {
+      "t": 23.8385,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "阅读 0.85s"
+    },
+    {
+      "t": 24.3725,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=558 分 4 段缓动"
+    },
+    {
+      "t": 25.8251,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "阅读 1.45s"
+    },
+    {
+      "t": 26.3652,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=762 分 4 段缓动"
+    },
+    {
+      "t": 27.7029,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "阅读 1.34s"
+    },
+    {
+      "t": 28.2823,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=679 分 5 段缓动"
+    },
+    {
+      "t": 28.9735,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "阅读 0.69s"
+    },
+    {
+      "t": 29.4664,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=591 分 4 段缓动"
+    },
+    {
+      "t": 30.6432,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "阅读 1.18s"
+    },
+    {
+      "t": 31.2382,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=506 分 4 段缓动"
+    },
+    {
+      "t": 32.3396,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "阅读 1.10s"
+    },
+    {
+      "t": 32.7684,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=623 分 3 段缓动"
+    },
+    {
+      "t": 33.6514,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "阅读 0.88s"
+    },
+    {
+      "t": 34.1767,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=432 分 4 段缓动"
+    },
+    {
+      "t": 35.3415,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "阅读 1.16s"
+    },
+    {
+      "t": 36.3968,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=747 分 6 段缓动"
+    },
+    {
+      "t": 37.6865,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "阅读 1.29s"
+    },
+    {
+      "t": 38.7601,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=791 分 6 段缓动"
+    },
+    {
+      "t": 39.1741,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "阅读 0.41s"
+    },
+    {
+      "t": 39.664,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=605 分 4 段缓动"
+    },
+    {
+      "t": 40.6567,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "阅读 0.99s"
+    },
+    {
+      "t": 41.2724,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=658 分 5 段缓动"
+    },
+    {
+      "t": 42.5948,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "阅读 1.32s"
+    },
+    {
+      "t": 43.091,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=507 分 3 段缓动"
+    },
+    {
+      "t": 43.9125,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "阅读 0.82s"
+    },
+    {
+      "t": 43.9135,
+      "layer": "scenario",
+      "action": "read",
+      "detail": "读到底部（13 屏）"
+    },
+    {
+      "t": 44.8484,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "读完准备返回 0.93s"
+    },
+    {
+      "t": 45.4868,
+      "layer": "engine",
+      "action": "back",
+      "detail": "https://www.zhihu.com/"
+    },
+    {
+      "t": 52.3226,
+      "layer": "engine",
+      "action": "ready",
+      "detail": "页面稳定"
+    },
+    {
+      "t": 53.4015,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "返回信息流 1.08s"
+    },
+    {
+      "t": 54.0838,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=389 分 5 段缓动"
+    },
+    {
+      "t": 54.9965,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "浏览信息流 0.91s"
+    },
+    {
+      "t": 54.9985,
+      "layer": "engine",
+      "action": "locate",
+      "detail": "[data-vfeed] -> (363,124)"
+    },
+    {
+      "t": 55.295,
+      "layer": "behavior",
+      "action": "hover",
+      "detail": "[data-vfeed] @(576,135) 拟人移动"
+    },
+    {
+      "t": 56.1744,
+      "layer": "engine",
+      "action": "goto",
+      "detail": "https://www.zhihu.com/question/2020544547147585527/answer/2021958693030217174"
+    },
+    {
+      "t": 56.1744,
+      "layer": "scenario",
+      "action": "open",
+      "detail": "打开 (.TopstoryItem .ContentItem-title a) → https://www.zhihu.com/question/2020544547147585527/answer/202195869303"
+    },
+    {
+      "t": 59.5511,
+      "layer": "engine",
+      "action": "ready",
+      "detail": "页面稳定"
+    },
+    {
+      "t": 60.6312,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "文章首屏 1.08s"
+    },
+    {
+      "t": 61.5381,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=557 分 6 段缓动"
+    },
+    {
+      "t": 62.6966,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "快速扫一眼 1.16s"
+    },
+    {
+      "t": 63.5711,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=817 分 6 段缓动"
+    },
+    {
+      "t": 64.3069,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "快速扫一眼 0.74s"
+    },
+    {
+      "t": 65.0974,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=614 分 5 段缓动"
+    },
+    {
+      "t": 66.1093,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "快速扫一眼 1.01s"
+    },
+    {
+      "t": 66.1093,
+      "layer": "scenario",
+      "action": "read",
+      "detail": "快速略读 3 屏"
+    },
+    {
+      "t": 66.5167,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "读完准备返回 0.41s"
+    },
+    {
+      "t": 67.3601,
+      "layer": "engine",
+      "action": "back",
+      "detail": "https://www.zhihu.com/"
+    },
+    {
+      "t": 71.9057,
+      "layer": "engine",
+      "action": "ready",
+      "detail": "页面稳定"
+    },
+    {
+      "t": 72.332,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "返回信息流 0.43s"
+    },
+    {
+      "t": 72.332,
+      "layer": "scenario",
+      "action": "browse",
+      "detail": "信息流共点开 2 条（目标 2）"
+    },
+    {
+      "t": 73.0382,
+      "layer": "engine",
+      "action": "goto",
+      "detail": "https://www.zhihu.com/"
+    },
+    {
+      "t": 77.5521,
+      "layer": "engine",
+      "action": "ready",
+      "detail": "页面稳定"
+    },
+    {
+      "t": 79.0313,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "回首页准备搜索 1.48s"
+    },
+    {
+      "t": 79.0323,
+      "layer": "scenario",
+      "action": "top",
+      "detail": "回到页顶搜索框"
+    },
+    {
+      "t": 79.0323,
+      "layer": "engine",
+      "action": "locate",
+      "detail": "#Popover1-toggle -> (810,19)"
+    },
+    {
+      "t": 80.0532,
+      "layer": "behavior",
+      "action": "click",
+      "detail": "#Popover1-toggle @(991,35) 直奔+微调"
+    },
+    {
+      "t": 80.6533,
+      "layer": "behavior",
+      "action": "type",
+      "detail": "4 chars 变节奏"
+    },
+    {
+      "t": 82.1183,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "输入后停顿 1.46s"
+    },
+    {
+      "t": 82.1183,
+      "layer": "scenario",
+      "action": "search",
+      "detail": "搜索热词『人工智能』"
+    },
+    {
+      "t": 82.3264,
+      "layer": "behavior",
+      "action": "enter",
+      "detail": "回车提交"
+    },
+    {
+      "t": 83.3531,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "等结果加载 1.03s"
+    },
+    {
+      "t": 83.3531,
+      "layer": "engine",
+      "action": "ready",
+      "detail": "页面稳定"
+    },
+    {
+      "t": 83.9719,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "搜索结果首屏 0.62s"
+    },
+    {
+      "t": 84.765,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=634 分 4 段缓动"
+    },
+    {
+      "t": 85.6357,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "浏览搜索结果 0.87s"
+    },
+    {
+      "t": 85.6377,
+      "layer": "engine",
+      "action": "locate",
+      "detail": "[data-vres] -> (367,96)"
+    },
+    {
+      "t": 86.3073,
+      "layer": "behavior",
+      "action": "hover",
+      "detail": "[data-vres] @(625,106) 拟人移动"
+    },
+    {
+      "t": 87.0442,
+      "layer": "engine",
+      "action": "goto",
+      "detail": "https://www.zhihu.com/question/2065714833606104237/answer/2073124822138341002"
+    },
+    {
+      "t": 87.0442,
+      "layer": "scenario",
+      "action": "open",
+      "detail": "打开 (.SearchResult-Card .ContentItem-title a) → https://www.zhihu.com/question/2065714833606104237/answer/207312482213"
+    },
+    {
+      "t": 90.4115,
+      "layer": "engine",
+      "action": "ready",
+      "detail": "页面稳定"
+    },
+    {
+      "t": 90.6999,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "结果首屏 0.29s"
+    },
+    {
+      "t": 91.4247,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=512 分 5 段缓动"
+    },
+    {
+      "t": 91.9875,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "快速扫一眼 0.56s"
+    },
+    {
+      "t": 92.7889,
+      "layer": "behavior",
+      "action": "scroll",
+      "detail": "dy=571 分 6 段缓动"
+    },
+    {
+      "t": 93.8801,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "快速扫一眼 1.09s"
+    },
+    {
+      "t": 93.8801,
+      "layer": "scenario",
+      "action": "read",
+      "detail": "快速略读 2 屏"
+    },
+    {
+      "t": 94.8196,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "读完准备返回 0.94s"
+    },
+    {
+      "t": 95.402,
+      "layer": "engine",
+      "action": "back",
+      "detail": "https://www.zhihu.com/search?type=content&q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD"
+    },
+    {
+      "t": 100.1367,
+      "layer": "engine",
+      "action": "ready",
+      "detail": "页面稳定"
+    },
+    {
+      "t": 101.0233,
+      "layer": "behavior",
+      "action": "dwell",
+      "detail": "返回结果页 0.89s"
+    },
+    {
+      "t": 101.0233,
+      "layer": "scenario",
+      "action": "search",
+      "detail": "搜索『人工智能』共点开 1 条结果"
+    },
+    {
+      "t": 101.0238,
+      "layer": "scenario",
+      "action": "done",
+      "detail": "final_url=https://www.zhihu.com/search?type=content&q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD"
+    },
+    {
+      "t": 101.0258,
+      "layer": "engine",
+      "action": "cookies",
+      "detail": "已保存会话 cookie → E:\\Auto-Boost_Account\\verisim\\profiles\\zhihu-chrome\\verisim_cookies.dat"
+    },
+    {
+      "t": 101.0278,
+      "layer": "engine",
+      "action": "close",
+      "detail": "nodriver"
+    }
+  ]
+}

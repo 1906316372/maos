@@ -1,0 +1,21 @@
+{
+  "name": "mobile-ios-safari",
+  "os": "ios",
+  "os_version": "17.5",
+  "browser": "safari",
+  "browser_version": "17.5",
+  "ua_string": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1",
+  "locale": "en-US",
+  "accept_language": "en-US,en;q=0.9",
+  "timezone": "America/Los_Angeles",
+  "screen": { "width": 393, "height": 852, "dpr": 3.0 },
+  "webgl": {
+    "vendor": "Apple Inc.",
+    "renderer": "Apple GPU"
+  },
+  "fonts": ["Helvetica Neue", "San Francisco", "Times New Roman"],
+  "hardware_concurrency": 6,
+  "device_memory": 4,
+  "touch": true,
+  "tempo": "average"
+}

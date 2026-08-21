@@ -1,0 +1,6 @@
+# 零依赖自检栈 —— 不启动真实浏览器，仅验证接口拼装与 RunLog 是否成立。
+# 用途：改完 core / adapter 后，秒级确认整条链路没断。
+persona:  static
+network:  direct
+engine:   stub
+behavior: naive

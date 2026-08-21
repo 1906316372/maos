@@ -1,0 +1,15 @@
+# core 骨架与 stub 自检栈：零依赖，纯标准库即可运行。
+# 以下为可选，按需接入对应 adapter 时再装。
+
+# 配置：装了走 PyYAML，未装走内置极简解析器（够跑本项目的 yaml 子集）
+PyYAML>=6.0
+
+# 第 0 档基线引擎
+playwright>=1.40         # 装后需执行: playwright install chromium
+
+# --- 后续档位待接（占位，先不装）---
+# undetected-chromedriver>=3.5
+# nodriver>=0.30
+# camoufox[geoip]>=0.4
+# browserforge>=1.2
+# humancursor>=1.1

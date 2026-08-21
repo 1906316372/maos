@@ -1,0 +1,8 @@
+# 真实 Chromium + 拟人行为 —— 任意 persona 通用。
+# 用途：在真实站点上快速演示行为轴（贝塞尔轨迹 / 变节奏打字 / 缓动滚动），
+# 无需装 nodriver / camoufox。引擎是普通 Playwright（不反检测），
+# 因此环境轴仍会暴露，适合观察"行为像人但指纹裸奔"的组合。
+persona:  static
+network:  direct
+engine:   playwright
+behavior: human

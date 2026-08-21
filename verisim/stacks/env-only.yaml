@@ -1,0 +1,7 @@
+# 第 1 档 · 只补环境轴 ① —— undetected-chromedriver，行为仍裸奔。
+# 预期：只查指纹的检测器失守；你的行为检测应在此抓出它（鼠标瞬移、无轨迹）。
+# 需要：pip install undetected-chromedriver selenium
+persona:  static
+network:  direct
+engine:   undetected
+behavior: naive

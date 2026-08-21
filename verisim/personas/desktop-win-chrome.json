@@ -1,0 +1,21 @@
+{
+  "name": "desktop-win-chrome",
+  "os": "windows",
+  "os_version": "10",
+  "browser": "chrome",
+  "browser_version": "126",
+  "ua_string": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+  "locale": "en-US",
+  "accept_language": "en-US,en;q=0.9",
+  "timezone": "America/New_York",
+  "screen": { "width": 1920, "height": 1080, "dpr": 1.0 },
+  "webgl": {
+    "vendor": "Google Inc. (NVIDIA)",
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "fonts": ["Arial", "Segoe UI", "Calibri", "Times New Roman", "Consolas"],
+  "hardware_concurrency": 12,
+  "device_memory": 16,
+  "touch": false,
+  "tempo": "average"
+}

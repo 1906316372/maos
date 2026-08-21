@@ -1,0 +1,26 @@
+# 浏览器用户目录（含登录 cookie / 会话，绝不提交）
+verisim/profiles/
+**/profiles/
+*.dat
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 运行产物
+*.log
+runlog*.json
+!verisim/runlog-zhihu.json
+
+# 环境 / 密钥
+.env
+.env.*
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

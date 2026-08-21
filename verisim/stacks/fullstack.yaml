@@ -1,0 +1,11 @@
+# 第 3 档 · 全栈（三轴全覆盖）—— 目标难度。
+#   ① 环境：camoufox 引擎级反指纹（Firefox 系）
+#   ① 指纹自洽：browserforge 生成，camoufox 注入同一份
+#   ② 网络：proxy（读 VERISIM_PROXY，未配置则直连降级）
+#   ③ 行为：拟人运动模型
+# 需要：pip install camoufox[geoip] browserforge && python -m camoufox fetch
+#      （可选）export VERISIM_PROXY=http://user:pass@host:port
+persona:  browserforge
+network:  proxy
+engine:   camoufox
+behavior: human

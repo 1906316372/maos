@@ -1,0 +1,18 @@
+# 示例站点档案 —— 测新网站只需复制此文件、改内容，无需动任何工具代码。
+base_url: https://example.com
+persona_constraints: { device: desktop }
+scroll_rounds: 3
+
+# 选择器全部集中在这里；剧本按语义引用，缺失项自动跳过。
+selectors:
+  feed:      ".feed-item"
+  login_btn: "#login"
+  username:  "input[name=username]"
+  password:  "input[name=password]"
+  submit:    "button[type=submit]"
+
+credentials:
+  username: demo_user
+  password: demo_pass
+
+scenario: browse_and_login

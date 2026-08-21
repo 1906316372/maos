@@ -1,0 +1,58 @@
+# 知乎 —— 登录态拟真浏览。仅用于你自己拥有/授权的账号做行为测试，勿规模化。
+#
+# 用法（配持久 profile，路 B：登一次，之后自动带登录态）：
+#   1) 首次登录（有头，手动扫码；成功后自动存进 profile）：
+#        python run.py --login --profile zhihu-chrome \
+#          --stack env-behavior --persona desktop-win-chrome --site zhihu
+#   2) 之后每次拟真跑（自动就是登录态；去掉 --login 即可）：
+#        python run.py --profile zhihu-chrome \
+#          --stack env-behavior --persona desktop-win-chrome --site zhihu --out runlog.json
+#   会话过期时，重跑第 1 步刷新即可。
+#
+# 引擎与 profile 要配对：Chrome 系（nodriver/undetected/playwright）用 Chrome persona +
+# 一个 profile 名；camoufox 是 Firefox 引擎，profile 不互通，另起一个名（如 zhihu-firefox）
+# 并配 desktop-win-firefox。登录时用哪套栈，之后就用同一套跑，避免"签发/使用环境不一致"。
+base_url: https://www.zhihu.com/
+persona_constraints: { device: desktop }
+
+scenario: browse_feed
+
+warmup_scrolls: 2      # 进来先随手滚几屏预热
+scroll_step: 600       # 预热每屏滚动量（像素）
+visits_range: [2, 3]   # 信息流点开几条（随机区间）
+query: 人工智能        # 搜索热词（模拟"查找新的热点"）
+search_visits: [1, 2]  # 搜索结果点开几条
+submit: enter          # 知乎搜索用回车提交
+login_wait: 300        # --login 时给真人扫码/登录的最长等待（秒）
+login_settle: 6        # --login 成功后停留落盘的秒数（让登录令牌写入磁盘）
+
+# 登录态判据（三级，从最可靠到兜底）：
+#   auth_cookie —— 知乎登录令牌 cookie，服务端认账的凭证本身，最可靠。
+#   login_url_marker —— 未登录访问首页会 302 到 /signin，URL 命中即判未登录。
+auth_cookie: z_c0
+login_url_marker: /signin
+
+# 选择器：知乎前端类名会变，这里给出候选（任一命中即可）；失效时用浏览器实扒更新。
+selectors:
+  # 登录态判据：右上角个人头像，仅登录后出现。用于自检 + --login 成功检测。
+  login_check:
+    - ".AppHeader-profileAvatar"
+    - "img.Avatar.AppHeader-profileAvatar"
+    - ".AppHeader-userInfo .Avatar"
+  # 信息流条目：点开"读一条"用。取首页 Feed 里的标题链接。
+  feed:
+    - ".TopstoryItem .ContentItem-title a"
+    - ".Feed .ContentItem-title a"
+    - ".Card .ContentItem-title a"
+  # 搜索框：知乎顶栏搜索输入框。实扒得 id=Popover1-toggle（placeholder 是动态热词，
+  # 不能按 placeholder 匹配）。class 里 Input 稳定、另一串是 hash 不可靠。
+  search_box:
+    - "#Popover1-toggle"
+    - "input.Input"
+    - "header input[type=text]"
+  # 搜索结果链接：结果页卡片里的标题链接
+  result_link:
+    - ".SearchResult-Card .ContentItem-title a"
+    - ".Card .ContentItem-title a"
+    - ".List-item .ContentItem-title a"
+    - ".ContentItem-title a"

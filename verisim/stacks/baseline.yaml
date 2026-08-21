@@ -1,0 +1,7 @@
+# 第 0 档基线 —— 真实 Playwright，裸奔，无任何反检测。
+# 预期：必须被你的检测器轻松识别（webdriver 标志 / CDP 泄漏 / 无鼠标轨迹）。
+# 需要：pip install playwright && playwright install chromium
+persona:  static
+network:  direct
+engine:   playwright
+behavior: naive

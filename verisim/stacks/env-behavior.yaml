@@ -1,0 +1,7 @@
+# 第 2 档 · 环境 ① + 行为 ③ —— nodriver + 拟人运动模型。
+# 你检测器最硬的对手之一：指纹干净 + 贝塞尔轨迹 + 变节奏打字。
+# 需要：pip install nodriver
+persona:  static
+network:  direct
+engine:   nodriver
+behavior: human
